@@ -106,7 +106,31 @@ I architect the systems, define the patterns, and use AI to accelerate execution
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
+
+### 🧭 [Dev+ Bar](https://github.com/therbta/devplusbar)
+
+<a href="https://github.com/therbta/devplusbar"><img src="https://raw.githubusercontent.com/therbta/devplusbar/main/assets/showcase.jpg" alt="Dev+ Bar menu-bar panel showing deploys, GitHub, Local and AI Usage tabs" /></a>
+
+A native macOS menu-bar app for the things developers check all day: PRs waiting on review, Vercel/Heroku deploys, failing GitHub Actions, forgotten dev servers holding a port, unpushed local work, and Claude Code / Codex usage limits. Talks to GitHub, Vercel and Heroku with your own tokens (stored in Keychain) — no server, no analytics.
+
+**Tech Stack:**
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS%2014%2B-000000?style=flat-square&logo=apple&logoColor=white)
+![GitHub API](https://img.shields.io/badge/GitHub%20API-181717?style=flat-square&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Heroku](https://img.shields.io/badge/Heroku-430098?style=flat-square&logo=heroku&logoColor=white)
+
+**Install:** `brew install --cask therbta/tap/devplusbar`
+
+**Links:**
+[![Latest Release](https://img.shields.io/github/v/release/therbta/devplusbar?label=release&color=f05a28&style=flat-square)](https://github.com/therbta/devplusbar/releases/latest)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=flat-square&logo=github)](https://github.com/therbta/devplusbar)
+
+![GitHub stars](https://img.shields.io/github/stars/therbta/devplusbar?style=social)
+
+</td>
+<td width="50%" valign="top">
 
 ### 🍌 [Nano Banana Pro Prompts](https://therbta.github.io/nano-banana-prompt-archive/)
 
