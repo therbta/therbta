@@ -1,62 +1,154 @@
-<p>
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/map-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/map-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/map-dark.svg">
-  <img src="assets/map-light.svg" width="100%" alt="Barış Taşkıran, lettered on a contour map.">
-</picture>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Baris+%F0%9F%91%8B;Senior+Full-Stack+Engineer;Building+Platform-Level+Systems;AI-Augmented+Development" alt="Typing SVG" />
+  </a>
 </p>
 
-I make software for bus riders, news readers, work crews and other developers.
-
-<br>
-
-<p>
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/buses-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/buses-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/buses-dark.svg">
-  <img src="assets/buses-light.svg" width="100%" alt="A map of the bus routes running today, in the transit agency's own colors.">
-</picture>
+<p align="center">
+  <a href="https://baristaskiran.dev"><img src="https://img.shields.io/badge/Website-baristaskiran.dev-blue?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="mailto:rbtaskiran@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"></a>
+  <a href="https://twitter.com/therbta"><img src="https://img.shields.io/twitter/follow/therbta?logo=twitter&style=for-the-badge"></a>
 </p>
 
-**[BTV Transit](https://apps.apple.com/us/app/btv-transit/id6824146774)** gets you around Vermont by bus. It counts down the stops while you ride and chimes before yours, even with the phone locked. The map shows the routes running today.
-
-<br>
-
-<p>
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/headline-mobile.svg">
-  <img src="assets/headline.svg" width="100%" alt="A headline being corrected. The name is blocked out, and the word arrested is struck through and replaced with cited.">
-</picture>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=therbta&label=Profile%20Views&color=70A5FD&style=flat" alt="Profile Views"/>
 </p>
 
-**[VT Scout](https://vtscout.com)** is a local news site that drafts most of its stories from public records. The hard part is teaching it what to leave out, like the name of someone who's been charged but not convicted.
+---
 
-<br>
+## 🚀 What I Do
 
-<p>
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/languages-mobile.svg">
-  <img src="assets/languages.svg" width="100%" alt="The five languages in the VEA employee app: English, Spanish, French, Haitian Creole and Nepali.">
-</picture>
+I design and build **platform-level systems**: ERPs, SaaS products, mobile apps, and AI-driven workflows.
+I turn real-world processes into **clean, scalable, reliable ecosystems** used daily by businesses and teams.
+
+**Recent highlights:**
+
+- **VEA Timeclock** — Full attendance, payroll, SMS, housing, transportation & reporting platform
+- **VT Scout** — Vermont-focused local news mobile app with React Native
+- **CEPA Test** — AI-powered CEFR exam system used by corporate teams
+
+I typically handle problems that normally require full engineering teams.
+
+---
+
+## ⚙️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,nextjs,vite,tailwind,prisma" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,kafka,graphql" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,firebase,supabase,vercel,cloudflare" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,figma,vscode" />
 </p>
 
-**[VEA Timeclock](https://veatimeclock.com)** is for staffing crews. They clock in from their phone, see where their ride is and check their pay, in whichever language they read best.
+**Core:** JavaScript, TypeScript, Node.js, React, React Native, Next.js, Vite
+**Styling:** Tailwind CSS, Shadcn UI
+**Backend:** REST APIs, GraphQL, Microservices, PostgreSQL, MySQL, Redis, Kafka
+**ORMs & Data:** Prisma, Drizzle, MongoDB
+**Cloud & Infra:** AWS, Google Cloud, Firebase, Supabase, Docker, Kubernetes, Vercel, Cloudflare
+**E-commerce:** Shopify (theme + storefront ops), Amazon Seller Central
+**Tools:** Git, GitHub Actions, CI/CD, Linux, Figma
 
-<br>
+---
 
-<p>
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/devplusbar-mobile.webp">
-  <img src="assets/devplusbar.webp" width="100%" alt="Two Dev+ Bar panels with sample data. One lists deploys, including a failed build with its error line. The other lists unpushed branches and the dev servers running on the Mac.">
-</picture>
+## 🤖 AI-Augmented Workflow
+
+I leverage AI tools to ship faster — not to replace engineering judgment.
+
+**Productivity Stack:**
+- **Claude Code (Opus)** — Autonomous multi-file edits, refactoring, and test generation
+- **Google Antigravity** — Agent-driven prototyping and UI iteration with Gemini 3 Pro
+
+I architect the systems, define the patterns, and use AI to accelerate execution.
+
+---
+
+## 🧠 What I'm Exploring
+
+- Agentic development workflows & AI-assisted architecture
+- Serverless & edge computing patterns
+- Modern DevOps & infrastructure as code
+- Product-driven system design
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <a href="https://github.com/therbta">
+    <img src="https://img.shields.io/github/followers/therbta?label=Followers&style=for-the-badge&logo=github&color=181717" alt="GitHub Followers"/>
+  </a>
+  <a href="https://github.com/therbta?tab=stars">
+    <img src="https://img.shields.io/github/stars/therbta?label=Stars&style=for-the-badge&logo=github&color=181717" alt="GitHub Stars"/>
+  </a>
 </p>
 
-**[Dev+ Bar](https://github.com/therbta/devplusbar)** sits in the Mac menu bar and tells me which deploy broke and which dev server I forgot to stop. You can have it too: `brew install --cask therbta/tap/devplusbar`
+<p align="center">
+  <img src="https://github-readme-stats-ten-zeta-34.vercel.app/api?username=therbta&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
+</p>
 
-<br>
+<p align="center">
+  <img src="https://github-readme-stats-ten-zeta-34.vercel.app/api/top-langs/?username=therbta&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</p>
 
-Next is **[Wunity](https://wunity.net)**, for meeting the people on your flight. I also build software for other companies at [802 Software](https://802.software), and I [fly a drone](https://www.youtube.com/@thebta-dev).
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=therbta&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
 
-[baristaskiran.dev](https://baristaskiran.dev) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/rbtaskiran) &nbsp;·&nbsp; [Email](mailto:rbtaskiran@gmail.com) &nbsp;·&nbsp; [how these maps are drawn](assets/draw.py)
+---
+
+## ⚡ Featured Projects Gallery
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧭 [Dev+ Bar](https://github.com/therbta/devplusbar)
+
+<a href="https://github.com/therbta/devplusbar"><img src="https://raw.githubusercontent.com/therbta/devplusbar/main/assets/showcase.jpg" alt="Dev+ Bar menu-bar panel showing deploys, GitHub, Local and AI Usage tabs" /></a>
+
+A native macOS menu-bar app for the things developers check all day: PRs waiting on review, Vercel/Heroku deploys, failing GitHub Actions, forgotten dev servers holding a port, unpushed local work, and Claude Code / Codex usage limits. Talks to GitHub, Vercel and Heroku with your own tokens (stored in Keychain) — no server, no analytics.
+
+**Tech Stack:**
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS%2014%2B-000000?style=flat-square&logo=apple&logoColor=white)
+![GitHub API](https://img.shields.io/badge/GitHub%20API-181717?style=flat-square&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Heroku](https://img.shields.io/badge/Heroku-430098?style=flat-square&logo=heroku&logoColor=white)
+
+**Install:** `brew install --cask therbta/tap/devplusbar`
+
+**Links:**
+[![Latest Release](https://img.shields.io/github/v/release/therbta/devplusbar?label=release&color=f05a28&style=flat-square)](https://github.com/therbta/devplusbar/releases/latest)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=flat-square&logo=github)](https://github.com/therbta/devplusbar)
+
+![GitHub stars](https://img.shields.io/github/stars/therbta/devplusbar?style=social)
+
+</td>
+<td width="50%" valign="top">
+
+### 🍌 [Nano Banana Pro Prompts](https://therbta.github.io/nano-banana-prompt-archive/)
+
+A collection of 496 curated AI prompts with advanced search, filtering, and pagination. Browse prompts by type, view examples, and copy with one click.
+
+**Tech Stack:**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-327FC7?style=flat-square&logo=github&logoColor=white)
+
+**Links:**
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-success?style=flat-square)](https://therbta.github.io/nano-banana-prompt-archive/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=flat-square&logo=github)](https://github.com/therbta/nano-banana-prompt-archive)
+
+![GitHub stars](https://img.shields.io/github/stars/therbta/nano-banana-prompt-archive?style=social)
+
+</td>
+</tr>
+</table>
+
+<!-- More projects can be added below following the same pattern -->
