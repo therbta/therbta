@@ -1,154 +1,96 @@
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Baris+%F0%9F%91%8B;Senior+Full-Stack+Engineer;Building+Platform-Level+Systems;AI-Augmented+Development" alt="Typing SVG" />
-  </a>
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/map-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/map-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/map-dark.svg">
+  <img src="assets/map-light.svg" width="100%" alt="Barış Taşkıran. A contour map running from Lake Champlain to Mount Mansfield, with South Burlington, Vermont marked.">
+</picture>
 </p>
 
-<p align="center">
-  <a href="https://www.thebt.dev"><img src="https://img.shields.io/badge/Website-thebt.dev-blue?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  <a href="mailto:rbtaskiran@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"></a>
-  <a href="https://twitter.com/therbta"><img src="https://img.shields.io/twitter/follow/therbta?logo=twitter&style=for-the-badge"></a>
+I'm Barış, a software engineer in South Burlington, Vermont. I've been at it for more than 15 years, mostly building for businesses with complicated days: crews to schedule, vans to track, a payroll that has to be right every week.
+
+I build VEA Timeclock for a Vermont staffing agency, and I run a small studio called [802 Software](https://802.software).
+
+[baristaskiran.dev](https://baristaskiran.dev) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/rbtaskiran) &nbsp;·&nbsp; [Email](mailto:rbtaskiran@gmail.com)
+
+## Work
+
+### [Dev+ Bar](https://github.com/therbta/devplusbar)
+
+<sub>Public source · macOS · Swift</sub>
+
+A menu-bar app for the things I kept opening browser tabs to check: reviews waiting on me, deploys, red workflows, the dev server still sitting on port 3000. When a build fails, it pulls the error line out of the log and puts it on the card.
+
+There's no Dev+ Bar server. The app talks to GitHub, Vercel and Heroku with your own tokens, and those stay in the Keychain.
+
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/devplusbar-mobile.webp">
+  <img src="assets/devplusbar.webp" width="100%" alt="Two Dev+ Bar panels with sample data. One lists deploys, including a failed build with its error line. The other lists unpushed branches and the dev servers running on the Mac.">
+</picture>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=therbta&label=Profile%20Views&color=70A5FD&style=flat" alt="Profile Views"/>
-</p>
+```sh
+brew install --cask therbta/tap/devplusbar
+```
 
----
+[Website](https://devplusbar.pages.dev) &nbsp;·&nbsp; [Latest release](https://github.com/therbta/devplusbar/releases/latest)
 
-## 🚀 What I Do
+### [VEA Timeclock](https://veatimeclock.com)
 
-I design and build **platform-level systems**: ERPs, SaaS products, mobile apps, and AI-driven workflows.
-I turn real-world processes into **clean, scalable, reliable ecosystems** used daily by businesses and teams.
+<sub>Commercial · Web, iPhone, Android</sub>
 
-**Recent highlights:**
+Time tracking, scheduling and employee records for staffing agencies. Workers punch in from their phone, see where their driver is, and find their paystubs in the same app. It comes in five languages, including Haitian Creole and Nepali, because the person being paid has to be able to read the timesheet.
 
-- **VEA Timeclock** — Full attendance, payroll, SMS, housing, transportation & reporting platform
-- **VT Scout** — Vermont-focused local news mobile app with React Native
-- **CEPA Test** — AI-powered CEFR exam system used by corporate teams
+[App Store](https://apps.apple.com/us/app/vea-employee/id6670502004) &nbsp;·&nbsp; [Google Play](https://play.google.com/store/apps/details?id=com.veatimeclock_mobile_app)
 
-I typically handle problems that normally require full engineering teams.
+### [BTV Transit](https://apps.apple.com/us/app/btv-transit/id6824146774)
 
----
+<sub>Free · iPhone · An 802 Software app</sub>
 
-## ⚙️ Tech Stack
+Bus trips across Vermont, planned on the phone from the published timetables, with no sign-up. Once you're on board it counts down the stops and chimes before yours, on the Lock Screen too. You can also give it a class schedule and it works backwards to the bus you need.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,nextjs,vite,tailwind,prisma" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,kafka,graphql" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,firebase,supabase,vercel,cloudflare" />
-</p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,figma,vscode" />
-</p>
+### [VT Scout](https://vtscout.com)
 
-**Core:** JavaScript, TypeScript, Node.js, React, React Native, Next.js, Vite
-**Styling:** Tailwind CSS, Shadcn UI
-**Backend:** REST APIs, GraphQL, Microservices, PostgreSQL, MySQL, Redis, Kafka
-**ORMs & Data:** Prisma, Drizzle, MongoDB
-**Cloud & Infra:** AWS, Google Cloud, Firebase, Supabase, Docker, Kubernetes, Vercel, Cloudflare
-**E-commerce:** Shopify (theme + storefront ops), Amazon Seller Central
-**Tools:** Git, GitHub Actions, CI/CD, Linux, Figma
+<sub>Independent · Web</sub>
 
----
+A Vermont news site. An automated pipeline drafts most stories from public sources like State Police releases and USGS river gauges, and links each one. Most of the interesting work is in what it refuses to publish. It won't name someone who's been charged but not convicted, and a headline can't turn "cited" into "arrested." A story that fails a check doesn't go out.
 
-## 🤖 AI-Augmented Workflow
+### [Live Chat](https://802.software/live-chat)
 
-I leverage AI tools to ship faster — not to replace engineering judgment.
+<sub>Commercial · An 802 Software product</sub>
 
-**Productivity Stack:**
-- **Claude Code (Opus)** — Autonomous multi-file edits, refactoring, and test generation
-- **Google Antigravity** — Agent-driven prototyping and UI iteration with Gemini 3 Pro
+Website chat that answers from a site's own pages and can book an appointment in the same conversation. If the team has already written an answer to a question, the visitor gets that answer word for word, with no AI generation. If the site doesn't cover it, the chat says so and offers a person.
 
-I architect the systems, define the patterns, and use AI to accelerate execution.
+### Not out yet
 
----
+[Wunity](https://wunity.net) is for meeting people on your flight, or stuck in the same airport. [StackPilot](https://802.software/portfolio/stackpilot) is Heroku monitoring for your phone, and it opens on whatever needs attention.
 
-## 🧠 What I'm Exploring
+## How it gets built
 
-- Agentic development workflows & AI-assisted architecture
-- Serverless & edge computing patterns
-- Modern DevOps & infrastructure as code
-- Product-driven system design
+I spend a lot of time on what happens when a record changes later. In payroll, a finalized run is saved as a snapshot, so correcting an old punch can't quietly change a check somebody already cashed.
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <a href="https://github.com/therbta">
-    <img src="https://img.shields.io/github/followers/therbta?label=Followers&style=for-the-badge&logo=github&color=181717" alt="GitHub Followers"/>
-  </a>
-  <a href="https://github.com/therbta?tab=stars">
-    <img src="https://img.shields.io/github/stars/therbta?label=Stars&style=for-the-badge&logo=github&color=181717" alt="GitHub Stars"/>
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats-ten-zeta-34.vercel.app/api?username=therbta&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats-ten-zeta-34.vercel.app/api/top-langs/?username=therbta&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=therbta&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
-
----
-
-## ⚡ Featured Projects Gallery
+I use Claude Code for refactors, tests and changes that touch a lot of files. The data model and the failure cases are where I slow down.
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧭 [Dev+ Bar](https://github.com/therbta/devplusbar)
-
-<a href="https://github.com/therbta/devplusbar"><img src="https://raw.githubusercontent.com/therbta/devplusbar/main/assets/showcase.jpg" alt="Dev+ Bar menu-bar panel showing deploys, GitHub, Local and AI Usage tabs" /></a>
-
-A native macOS menu-bar app for the things developers check all day: PRs waiting on review, Vercel/Heroku deploys, failing GitHub Actions, forgotten dev servers holding a port, unpushed local work, and Claude Code / Codex usage limits. Talks to GitHub, Vercel and Heroku with your own tokens (stored in Keychain) — no server, no analytics.
-
-**Tech Stack:**
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS%2014%2B-000000?style=flat-square&logo=apple&logoColor=white)
-![GitHub API](https://img.shields.io/badge/GitHub%20API-181717?style=flat-square&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Heroku](https://img.shields.io/badge/Heroku-430098?style=flat-square&logo=heroku&logoColor=white)
-
-**Install:** `brew install --cask therbta/tap/devplusbar`
-
-**Links:**
-[![Latest Release](https://img.shields.io/github/v/release/therbta/devplusbar?label=release&color=f05a28&style=flat-square)](https://github.com/therbta/devplusbar/releases/latest)
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=flat-square&logo=github)](https://github.com/therbta/devplusbar)
-
-![GitHub stars](https://img.shields.io/github/stars/therbta/devplusbar?style=social)
-
-</td>
-<td width="50%" valign="top">
-
-### 🍌 [Nano Banana Pro Prompts](https://therbta.github.io/nano-banana-prompt-archive/)
-
-A collection of 496 curated AI prompts with advanced search, filtering, and pagination. Browse prompts by type, view examples, and copy with one click.
-
-**Tech Stack:**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-327FC7?style=flat-square&logo=github&logoColor=white)
-
-**Links:**
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-success?style=flat-square)](https://therbta.github.io/nano-banana-prompt-archive/)
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=flat-square&logo=github)](https://github.com/therbta/nano-banana-prompt-archive)
-
-![GitHub stars](https://img.shields.io/github/stars/therbta/nano-banana-prompt-archive?style=social)
-
-</td>
-</tr>
+  <tr><td><b>Web</b></td><td>TypeScript, React, Next.js, Tailwind CSS</td></tr>
+  <tr><td><b>Apps</b></td><td>React Native, Expo, Swift</td></tr>
+  <tr><td><b>Server</b></td><td>Node.js, Express, PostgreSQL, Redis, Firebase, Supabase</td></tr>
+  <tr><td><b>Hosting</b></td><td>AWS, Google Cloud, Heroku, Vercel, Docker</td></tr>
+  <tr><td><b>Integrations</b></td><td>QuickBooks, Shopify, Google Calendar</td></tr>
 </table>
 
-<!-- More projects can be added below following the same pattern -->
+## Away from the desk
+
+I travel between Vermont and Türkiye, like a long drive, and usually have a drone with me. The footage ends up on [YouTube](https://www.youtube.com/@thebta-dev).
+
+The map at the top is real terrain, drawn from USGS elevation data by [a script in this repo](assets/map.py). Below is the same ground from the side. My [website](https://baristaskiran.dev) shows the night sky over the same spot.
+
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/profile-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg">
+  <img src="assets/profile-light.svg" width="100%" alt="Elevation profile from Lake Champlain through South Burlington to the summit of Mount Mansfield, 18 miles away.">
+</picture>
+</p>
