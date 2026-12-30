@@ -16,11 +16,11 @@ I live at the orange dot, and I make software there.
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/buses-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/buses-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/buses-dark.svg">
-  <img src="assets/buses-light.svg" width="100%" alt="Green Mountain Transit bus routes around Burlington, Vermont, in the agency's own colours.">
+  <img src="assets/buses-light.svg" width="100%" alt="Today's Green Mountain Transit bus routes around Burlington, Vermont, in the agency's own colors.">
 </picture>
 </p>
 
-**[BTV Transit](https://apps.apple.com/us/app/btv-transit/id6824146774)** gets you around Vermont by bus. It counts down the stops while you ride and chimes before yours, even with the phone locked. Those are the real routes around Burlington.
+**[BTV Transit](https://apps.apple.com/us/app/btv-transit/id6824146774)** gets you around Vermont by bus. It counts down the stops while you ride and chimes before yours, even with the phone locked. The map shows the routes running today around Burlington.
 
 <br>
 
