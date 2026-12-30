@@ -3,11 +3,11 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/map-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/map-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/map-dark.svg">
-  <img src="assets/map-light.svg" width="100%" alt="Barış Taşkıran. A contour map running from Lake Champlain to Mount Mansfield, with South Burlington, Vermont marked.">
+  <img src="assets/map-light.svg" width="100%" alt="Barış Taşkıran, lettered on a contour map.">
 </picture>
 </p>
 
-I live at the orange dot, and I make software there.
+I make software for bus riders, news readers, work crews and other developers.
 
 <br>
 
@@ -16,11 +16,11 @@ I live at the orange dot, and I make software there.
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/buses-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/buses-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/buses-dark.svg">
-  <img src="assets/buses-light.svg" width="100%" alt="Today's Green Mountain Transit bus routes around Burlington, Vermont, in the agency's own colors.">
+  <img src="assets/buses-light.svg" width="100%" alt="A map of the bus routes running today, in the transit agency's own colors.">
 </picture>
 </p>
 
-**[BTV Transit](https://apps.apple.com/us/app/btv-transit/id6824146774)** gets you around Vermont by bus. It counts down the stops while you ride and chimes before yours, even with the phone locked. The map shows the routes running today around Burlington.
+**[BTV Transit](https://apps.apple.com/us/app/btv-transit/id6824146774)** gets you around Vermont by bus. It counts down the stops while you ride and chimes before yours, even with the phone locked. The map shows the routes running today.
 
 <br>
 
@@ -31,7 +31,7 @@ I live at the orange dot, and I make software there.
 </picture>
 </p>
 
-**[VT Scout](https://vtscout.com)** is a Vermont news site that drafts most of its stories from public records. The hard part is teaching it what to leave out, like the name of someone who's been charged but not convicted.
+**[VT Scout](https://vtscout.com)** is a local news site that drafts most of its stories from public records. The hard part is teaching it what to leave out, like the name of someone who's been charged but not convicted.
 
 <br>
 
@@ -57,15 +57,6 @@ I live at the orange dot, and I make software there.
 
 <br>
 
-Next is **[Wunity](https://wunity.net)**, for meeting the people on your flight. I also build software for other companies at [802 Software](https://802.software), and I [fly a drone](https://www.youtube.com/@thebta-dev) around Vermont.
-
-<p>
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/profile-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg">
-  <img src="assets/profile-light.svg" width="100%" alt="Elevation profile from Lake Champlain through South Burlington to the summit of Mount Mansfield, 18 miles away.">
-</picture>
-</p>
+Next is **[Wunity](https://wunity.net)**, for meeting the people on your flight. I also build software for other companies at [802 Software](https://802.software), and I [fly a drone](https://www.youtube.com/@thebta-dev).
 
 [baristaskiran.dev](https://baristaskiran.dev) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/rbtaskiran) &nbsp;·&nbsp; [Email](mailto:rbtaskiran@gmail.com) &nbsp;·&nbsp; [how these maps are drawn](assets/draw.py)
