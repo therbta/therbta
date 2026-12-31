@@ -1,0 +1,38 @@
+name: Update the card
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install numpy pillow scikit-image
+
+      - run: git clone --quiet https://github.com/therbta/devplusbar "$RUNNER_TEMP/devplusbar"
+
+      - run: python assets/card.py "$RUNNER_TEMP/devplusbar"
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Commit
+        run: |
+          git add assets/card.svg assets/card-mobile.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update the card"
+          git pull --rebase
+          git push
