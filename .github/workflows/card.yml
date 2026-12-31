@@ -29,7 +29,8 @@ jobs:
 
       - name: Commit
         run: |
-          git add assets/card.svg assets/card-mobile.svg
+          mkdir -p years
+          git add --all assets years README.md
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

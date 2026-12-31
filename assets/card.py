@@ -24,7 +24,9 @@ from skimage.exposure import equalize_adapthist
 
 LOGIN = "therbta"
 ASSETS = Path(__file__).resolve().parent
-PORTRAIT_SOURCE = "Sources/DevPlusBar/AppDelegate.swift"
+YEARS = ASSETS.parent / "years"
+README = ASSETS.parent / "README.md"
+FIRST_YEAR = 2026
 LOG_START = "59ee21c"  # commit messages are in English from here on
 FONT = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace"
 
@@ -95,6 +97,24 @@ def pick_commits(repo, count=5, longest=56):
     return random.sample([c for c in commits if len(c[1]) <= longest], count)
 
 
+def release_file(repo):
+    """The app source file that changed most in the newest release, as it was in that release."""
+    def git(*args):
+        return subprocess.run(["git", "-C", repo, *args], capture_output=True, text=True, check=True).stdout
+
+    tags = git("tag", "--list", "v*", "--sort=-version:refname").split()
+    for tag, previous in zip(tags, tags[1:]):
+        changes = []
+        diff = git("diff", "--numstat", "--no-renames", "--diff-filter=AM", previous, tag, "--", "Sources/*.swift")
+        for line in diff.splitlines():
+            added, removed, path = line.split("\t")
+            changes.append((int(added) + int(removed), path))
+        if changes:
+            path = max(changes)[1]
+            return Path(path).name, tag.removeprefix("v"), git("show", f"{tag}:{path}")
+    raise SystemExit("No release with a changed Swift file")
+
+
 def short(day):
     return f"{day:%b} {day.day}"
 
@@ -140,10 +160,9 @@ def rule(x, y, width):
     return f'<path d="M{x} {y:.0f}h{width:.0f}" stroke="{RULE}"/>'
 
 
-def draw_portrait(repo, x0, y0, columns=108, rows=58, cell=4.08, leading=7.35, size=7):
+def draw_portrait(source, x0, y0, columns=108, rows=58, cell=4.08, leading=7.35, size=7):
     """Each letter is the next character of the source file. The colour carries the picture."""
-    source = (Path(repo) / PORTRAIT_SOURCE).read_text()
-    source = re.sub(r"\s+", "", re.sub(r"//.*", "", source))
+    source = re.sub(r"[^!-~]+", "", re.sub(r"//.*", "", source))
 
     photo = Image.open(ASSETS / "avatar.png").convert("RGB")
     mask = Image.new("L", photo.size, 0)
@@ -266,8 +285,8 @@ def draw_log(x, y, width, size, leading, commits):
     return "".join(out), y + leading * 0.8
 
 
-def save(name, width, height, body):
-    (ASSETS / name).write_text(f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" role="img" font-family="{FONT}">
+def save(path, width, height, body):
+    path.write_text(f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}" role="img" font-family="{FONT}">
 <title>Terminal card for {LOGIN}</title>
 <style>.cursor{{animation:blink 1.2s steps(1) infinite}}@keyframes blink{{50%{{opacity:0}}}}@media(prefers-reduced-motion:reduce){{.cursor{{animation:none}}}}</style>
 <rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="8" fill="{BACKGROUND}" stroke="{RULE}"/>
@@ -276,23 +295,65 @@ def save(name, width, height, body):
 """, encoding="utf-8")
 
 
-def draw_cards(repo, days, public_repos, commits, last_day):
+def draw_cards(desktop, mobile, release, days, public_repos, commits, last_day):
     lines = year_lines(days, public_repos)
-    note = ("// me, typeset in AppDelegate.swift", DIM)
+    name, version, source = release
+    note = (f"// me, typeset in {name}, {version}", DIM)
 
     info, y = draw_info(478, 46, 428, 14.5, 23, 138, last_day.year, lines)
     log, bottom = draw_log(24, 474, 882, 13.5, 21, commits)
-    save("card.svg", 930, int(bottom), "\n".join([
-        draw_portrait(repo, 12, 22), text(24, 457, 11.5, note), info,
+    save(desktop, 930, int(bottom), "\n".join([
+        draw_portrait(source, 12, 22), text(24, 457, 11.5, note), info,
         draw_year(478, y + 2, 428, 70, 11, days, last_day.year), log,
     ]))
 
     info, y = draw_info(24, 500, 432, 16, 26, 148, last_day.year, lines)
     log, bottom = draw_log(24, y + 100, 432, 11.3, 21, commits)
-    save("card-mobile.svg", 480, int(bottom), "\n".join([
-        draw_portrait(repo, 20, 24), text(24, 461, 13, note), info,
+    save(mobile, 480, int(bottom), "\n".join([
+        draw_portrait(source, 20, 24), text(24, 461, 13, note), info,
         draw_year(24, y, 432, 64, 13, days, last_day.year), log,
     ]))
+
+
+def archive_year(year, release, commits):
+    """Keeps the final card of a finished year on its own page."""
+    page = YEARS / f"{year}.md"
+    if year < FIRST_YEAR or page.exists():
+        return
+
+    YEARS.mkdir(exist_ok=True)
+    last_day = date(year, 12, 31)
+    days, public_repos = load_stats(last_day)
+    draw_cards(YEARS / f"{year}.svg", YEARS / f"{year}-mobile.svg", release, days, public_repos, commits, last_day)
+
+    summary = escape(". ".join(f"{label}: {value}" for label, value in year_lines(days, public_repos)))
+    page.write_text(f"""# {year}
+
+<p>
+<picture>
+<source media="(max-width: 600px)" srcset="{year}-mobile.svg">
+<img src="{year}.svg" width="100%" alt="The final terminal card of {year}. {summary}.">
+</picture>
+</p>
+
+[Back to the current card](https://github.com/{LOGIN})
+""", encoding="utf-8")
+
+
+def link_years():
+    years = sorted((page.stem for page in YEARS.glob("*.md")), reverse=True)
+    if not years:
+        return
+    links = " · ".join(f"[{year}](years/{year}.md)" for year in years)
+    readme = README.read_text(encoding="utf-8")
+    readme, found = re.subn(
+        r"<!-- years -->.*?<!-- /years -->",
+        f"<!-- years -->\n\nEarlier: {links}\n\n<!-- /years -->",
+        readme, flags=re.S,
+    )
+    if not found:
+        raise SystemExit("README.md has lost its years markers")
+    README.write_text(readme, encoding="utf-8")
 
 
 def main():
@@ -300,7 +361,11 @@ def main():
     # Full days only, so the run just after midnight on January 1 shows the finished year.
     last_day = datetime.now(ZoneInfo("America/New_York")).date() - timedelta(days=1)
     days, public_repos = load_stats(last_day)
-    draw_cards(repo, days, public_repos, pick_commits(repo), last_day)
+    release, commits = release_file(repo), pick_commits(repo)
+    draw_cards(ASSETS / "card.svg", ASSETS / "card-mobile.svg", release, days, public_repos, commits, last_day)
+
+    archive_year(last_day.year - 1, release, commits)
+    link_years()
 
 
 if __name__ == "__main__":
