@@ -5,7 +5,11 @@
 </picture>
 </p>
 
-<!-- years --><!-- /years -->
+<!-- years -->
+
+Earlier: [2026](years/2026.md)
+
+<!-- /years -->
 
 The code in the portrait is [Dev+ Bar](https://github.com/therbta/devplusbar), my Mac menu-bar app for broken deploys, PRs waiting on review and whatever is still holding port 3000. Read it, [break it](https://github.com/therbta/devplusbar/issues), or run it:
 
